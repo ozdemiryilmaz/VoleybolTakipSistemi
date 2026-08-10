@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(ls)",
+      "Exec(python)",
+      "Exec(del)",
+      "Exec(pip install)",
+      "Exec(Get-ChildItem)",
+      "Exec(sudo)"
+    ]
+  }
+}
